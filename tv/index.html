@@ -226,7 +226,7 @@
 
   /* ---------- one-card plan layout ---------- */
   .plan-card--single{width:100%;max-width:90vmin;margin:0 auto;padding:2vmin 2.4vmin;display:flex;flex-direction:column;gap:1.2vmin;background:linear-gradient(165deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:.15vmin solid rgba(212,175,55,.3);border-radius:2.4vmin;backdrop-filter:blur(8px)}
-  .plan-row{display:grid;grid-template-columns:1fr auto auto;gap:1.2vmin;align-items:center;padding:1.2vmin 1.4vmin;border-radius:1.6vmin;background:rgba(255,255,255,.03);border:.1vmin solid var(--line);transition:border-color .3s ease}
+  .plan-row{display:grid;grid-template-columns:auto 1fr auto;gap:1.2vmin;align-items:center;padding:1.2vmin 1.4vmin;border-radius:1.6vmin;background:rgba(255,255,255,.03);border:.1vmin solid var(--line);transition:border-color .3s ease}
   .plan-row--hot{background:linear-gradient(165deg,rgba(212,175,55,.10),rgba(255,255,255,.02));border-color:rgba(212,175,55,.4)}
   .plan-row__info{display:flex;flex-direction:column;gap:.3vmin}
   .plan-row__dur{font-family:var(--font-display);font-size:2.4vmin;color:#fff;line-height:.95}
@@ -256,35 +256,35 @@
         </div>
         <div class="plan-card plan-card--single">
           <div class="plan-row">
+            <span class="plan-row__discount plan-row__discount--none"></span>
             <div class="plan-row__info">
               <p class="plan-row__dur">1 Month</p>
               <p class="plan-row__benefit">Full gym access · trainer on the floor</p>
             </div>
-            <span class="plan-row__discount plan-row__discount--none"></span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
+            <span class="plan-row__discount">17% OFF</span>
             <div class="plan-row__info">
               <p class="plan-row__dur">3 Months</p>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
-            <span class="plan-row__discount">17% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
+            <span class="plan-row__discount">24% OFF</span>
             <div class="plan-row__info">
               <p class="plan-row__dur">6 Months</p>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
-            <span class="plan-row__discount">24% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
+            <span class="plan-row__discount">22% OFF</span>
             <div class="plan-row__info">
               <p class="plan-row__dur">12 Months</p>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
-            <span class="plan-row__discount">22% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="countdown-bar">
