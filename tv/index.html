@@ -226,18 +226,18 @@
 
   /* ---------- one-card plan layout ---------- */
   .plan-card--single{width:100%;max-width:90vmin;margin:0 auto;padding:2vmin 2.4vmin;display:flex;flex-direction:column;gap:1.2vmin;background:linear-gradient(165deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:.15vmin solid rgba(212,175,55,.3);border-radius:2.4vmin;backdrop-filter:blur(8px)}
-  .plan-row{display:grid;grid-template-columns:1fr auto;gap:1vmin;align-items:center;padding:1.2vmin 1.4vmin;border-radius:1.6vmin;background:rgba(255,255,255,.03);border:.1vmin solid var(--line);transition:border-color .3s ease}
+  .plan-row{display:grid;grid-template-columns:1fr auto auto;gap:1.2vmin;align-items:center;padding:1.2vmin 1.4vmin;border-radius:1.6vmin;background:rgba(255,255,255,.03);border:.1vmin solid var(--line);transition:border-color .3s ease}
   .plan-row--hot{background:linear-gradient(165deg,rgba(212,175,55,.10),rgba(255,255,255,.02));border-color:rgba(212,175,55,.4)}
   .plan-row__info{display:flex;flex-direction:column;gap:.3vmin}
   .plan-row__dur{font-family:var(--font-display);font-size:2.4vmin;color:#fff;line-height:.95}
-  .plan-row__discount{display:inline-block;align-self:flex-start;background:transparent;color:var(--orange);font-size:1.1vmin;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.3vmin .8vmin;border:1px solid rgba(212,175,55,.4);border-radius:.6vmin;margin-top:.3vmin}
+  .plan-row__discount{display:inline-flex;align-items:center;justify-content:center;background:var(--highlight);color:#fff;font-size:2vmin;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:.6vmin 1.4vmin;border-radius:.8vmin;min-width:9vmin;text-align:center;box-shadow:0 0 1.6vmin rgba(255,92,26,.5)}
   .plan-row__benefit{font-size:1.25vmin;color:#b9bbc6;line-height:1.3;margin-top:.2vmin}
   .plan-row__prices{display:flex;align-items:baseline;gap:.8vmin;justify-content:flex-end}
   .plan-row__was{color:var(--muted);text-decoration:line-through;font-size:1.6vmin;font-weight:700}
   .plan-row__price{font-family:var(--font-display);font-size:2.8vmin;line-height:1;color:#fff}
   .plan-row--hot .plan-row__price{color:var(--highlight)}
   .plan-row__per{font-size:1vmin;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)}
-  .plan-row__countdown{grid-column:1 / -1;font-size:1.1vmin;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right;padding-top:.4vmin;border-top:.1vmin solid rgba(255,255,255,.06)}
+  .plan-row__countdown{font-size:1.1vmin;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right;padding-top:.4vmin}
 </style>
 </head>
 <body>
@@ -260,29 +260,31 @@
               <p class="plan-row__dur">1 Month</p>
               <p class="plan-row__benefit">Full gym access · trainer on the floor</p>
             </div>
+            <span class="plan-row__discount plan-row__discount--none"></span>
+            <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
             <div class="plan-row__info">
               <p class="plan-row__dur">3 Months</p>
-              <span class="plan-row__discount">17% OFF</span>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
+            <span class="plan-row__discount">17% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
             <div class="plan-row__info">
               <p class="plan-row__dur">6 Months</p>
-              <span class="plan-row__discount">24% OFF</span>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
+            <span class="plan-row__discount">24% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="plan-row plan-row--hot">
             <div class="plan-row__info">
               <p class="plan-row__dur">12 Months</p>
-              <span class="plan-row__discount">22% OFF</span>
               <p class="plan-row__benefit">Full gym access · steam bath · trainer</p>
             </div>
+            <span class="plan-row__discount">22% OFF</span>
             <p class="plan-row__countdown">Sale ending in <span data-countdown>00:00:00</span></p>
           </div>
           <div class="countdown-bar">
@@ -292,7 +294,7 @@
           <aside class="trial-card trial-card--bottom">
             <p class="eyebrow">Try before you join</p>
             <h3>One-day<br>trial pass</h3>
-              <p>Full floor access for a day. Adjusted against membership within 7 days.</p>
+            <p>Full floor access for a day. Adjusted against membership within 7 days.</p>
           </aside>
         </div>
       </div>
