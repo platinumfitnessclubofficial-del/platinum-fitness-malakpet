@@ -1054,6 +1054,50 @@ a.info-card:hover { border-color: rgba(212,175,55,0.4); transform: translateY(-2
 .map-bar strong { font-family: var(--font-display); font-size: 0.9rem; letter-spacing: 0.05em; color: var(--ink); text-transform: uppercase; }
 .map-bar .btn { min-height: 42px; padding: 0.5rem 1rem; font-size: 0.76rem; white-space: nowrap; }
 
+/* Service areas ------------------------------------------------------------ */
+.section--areas { background: var(--bg); border-top: 1px solid var(--line); }
+.areas-grid {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.7rem;
+}
+.areas-grid li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.85rem 1.05rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.areas-grid li:hover { border-color: rgba(212, 175, 55, 0.45); transform: translateY(-2px); }
+.areas-grid strong {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.areas-grid span { font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
+.areas-note {
+  margin-top: 1.6rem;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.areas-note a { color: var(--orange); font-weight: 700; text-decoration: none; }
+.areas-note a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .areas-grid { grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  .areas-grid li { flex-direction: column; gap: 0.15rem; padding: 0.7rem 0.8rem; }
+  .areas-grid strong { font-size: 0.82rem; }
+}
+
 /* FAQ --------------------------------------------------------------------- */
 .section--faq { background: var(--bg-2); border-top: 1px solid var(--line); }
 .faq { display: grid; gap: 0.6rem; max-width: 880px; margin-inline: auto; }
