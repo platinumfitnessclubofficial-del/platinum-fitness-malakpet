@@ -29,6 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/tunnel.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -124,6 +125,14 @@
     ]
   }
   </script>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5F2D47LC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -189,6 +198,45 @@
   </header>
 
   <main id="main">
+
+    <!-- Perspective tunnel hero ------------------------------------------- -->
+    <section class="tunnel" id="tunnel-hero" data-tunnel aria-label="Platinum Fitness Club Unisex, Malakpet">
+      <div class="tunnel__stage">
+        <div class="tunnel__grid" aria-hidden="true"></div>
+        <div class="tunnel__glow" aria-hidden="true"></div>
+        <div class="tunnel__ring tunnel__ring--inner" aria-hidden="true"></div>
+        <div class="tunnel__ring tunnel__ring--outer" aria-hidden="true"></div>
+
+        <div class="tunnel__anchor">
+          <p class="tunnel__kicker">New Malakpet · Hyderabad</p>
+          <h1 class="tunnel__title">
+            Train where<br><span class="accent">Malakpet</span><br>gets stronger.
+          </h1>
+          <p class="tunnel__lede">
+            8,000 sq ft of serious equipment, 500+ live members and a floor that never
+            feels like a crowd. Strength, cardio, steam bath and trainer guidance — all
+            under one roof, opposite Zudio at Metro Pillar 1456.
+          </p>
+        </div>
+
+        <div class="tunnel__plane" aria-hidden="true"></div>
+
+        <div class="tunnel__prompt" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <span class="tunnel__prompt-line"></span>
+        </div>
+
+        <div class="tunnel__rail" aria-hidden="true"><i></i></div>
+      </div>
+
+      <noscript>
+        <div class="container" style="padding:40px 0">
+          <h1>Train where Malakpet gets stronger.</h1>
+          <p>8,000 sq ft unisex gym in New Malakpet, Hyderabad. Open 6 AM – 11 PM, Mon–Sat.</p>
+        </div>
+      </noscript>
+    </section>
+
     <!-- Hero ------------------------------------------------------------- -->
     <section class="hero" id="top">
       <div class="hero__bg" aria-hidden="true"></div>
@@ -757,5 +805,6 @@
   </script>
   <script type="module" src="assets/js/motion3d.js"></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/tunnel.js" defer></script>
 </body>
 </html>
