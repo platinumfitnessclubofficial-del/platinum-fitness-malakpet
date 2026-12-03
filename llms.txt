@@ -1,0 +1,39 @@
+# Platinum Fitness Club Unisex, Malakpet
+
+> Unisex gym in New Malakpet, Hyderabad. 8,000 sq ft floor, 500+ live members, 4.8/5 rating from 85+ Justdial reviews. Strength training, cardio zone, weekly steam bath, trainer guidance, lockers and showers.
+
+## Key facts
+
+- Name: Platinum Fitness Club Unisex
+- Location: 2nd Floor, Opp. Zudio, Metro Pillar No. 1456, Anand Nagar Colony, New Malakpet, Hyderabad 500036, Telangana, India
+- Phone: +91 74167 69922
+- WhatsApp: https://wa.me/917416769922
+- Hours: Monday–Saturday 6:00 AM – 11:00 PM, Sunday closed
+- Membership: unisex, one gym entry per day, no transfer/refund/freeze
+- Trial: ₹500 one-day trial pass, adjusted against membership taken within 7 days
+
+## Pricing
+
+- 1 month: ₹5,000
+- 3 months: ₹12,000 rack rate
+- 6 months: ₹17,000
+- 12 months: ₹23,000
+- Today's spot offers (change daily, first come first served): 3 months ₹9,999 · 6 months ₹13,000 · 12 months ₹18,000
+
+## Amenities
+
+- 8,000 sq ft training floor
+- Cardio zone: treadmills, cross trainers, cycles
+- Strength training: free weights and machines
+- Weekly steam bath (included in membership)
+- Open lockers and clean showers
+- Trainer guidance + written exercise card in week one
+
+## Pages
+
+- [Home](index.html): membership rates, spot offers, location, FAQ
+- [TV display board](tv/index.html): live offers shown on in-club screens
+
+## About this file
+
+This file follows the llms.txt standard to help AI assistants answer questions about this gym accurately. For structured data, see the JSON-LD blocks in index.html (LocalBusiness/ExerciseGym, FAQPage, SpeakableSpecification).
