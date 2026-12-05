@@ -1098,6 +1098,32 @@ a.info-card:hover { border-color: rgba(212,175,55,0.4); transform: translateY(-2
   .areas-grid strong { font-size: 0.82rem; }
 }
 
+/* Quick answer (AIO / featured snippets) ----------------------------------- */
+.quick-answer {
+  max-width: 880px;
+  margin: 0 auto 2rem;
+  padding: 1.4rem 1.6rem;
+  background: var(--surface);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-left: 4px solid var(--orange);
+  border-radius: var(--radius-sm);
+}
+.quick-answer__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+.quick-answer__text {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.quick-answer__text strong { color: var(--ink); }
+
 /* FAQ --------------------------------------------------------------------- */
 .section--faq { background: var(--bg-2); border-top: 1px solid var(--line); }
 .faq { display: grid; gap: 0.6rem; max-width: 880px; margin-inline: auto; }

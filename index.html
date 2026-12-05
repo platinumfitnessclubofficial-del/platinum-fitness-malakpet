@@ -28,7 +28,9 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@300..800&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/tunnel.css">
   <script type="application/ld+json">
@@ -37,15 +39,13 @@
     "@type": ["ExerciseGym", "LocalBusiness", "HealthAndBeautyBusiness"],
     "name": "Platinum Fitness Club Unisex",
     "alternateName": "Platinum Fitness Malakpet",
-    "description": "8,000 sq ft unisex gym in New Malakpet, Hyderabad with cardio, strength training, steam bath, lockers and showers. 500+ live members. Today's spot offers: 3 months ₹9,999, 6 months ₹11,999, 12 months ₹17,999.",
+    "description": "8,000 sq ft unisex gym in New Malakpet, Hyderabad with cardio, strength training, steam bath, lockers and showers. 500+ live members. Today's spot offers: 3 months ₹9,999, 6 months ₹13,000, 12 months ₹18,000.",
     "telephone": "+91-74167-69922",
     "image": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/assets/img/gym-brand-wall.jpg",
     "url": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/",
-    "priceRange": "₹5,000 – ₹23,000",
+    "priceRange": "₹500 - ₹23,000",
     "currenciesAccepted": "INR",
     "paymentAccepted": "Cash, UPI, Card",
-    "currenciesAccepted": "INR",
-    "priceRange": "₹500 - ₹23,000",
     "publicAccess": true,
     "smokingAllowed": false,
     "address": {
@@ -100,9 +100,9 @@
         { "@type": "Offer", "name": "1 month membership", "price": "5000", "priceCurrency": "INR" },
         { "@type": "Offer", "name": "6 months membership", "price": "17000", "priceCurrency": "INR" },
         { "@type": "Offer", "name": "12 months membership", "price": "23000", "priceCurrency": "INR" },
-        { "@type": "Offer", "name": "Today's spot offer - 3 months", "price": "9999", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-11-28" },
-        { "@type": "Offer", "name": "Today's spot offer - 6 months", "price": "13000", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-11-28" },
-        { "@type": "Offer", "name": "Today's spot offer - 12 months", "price": "18000", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-11-28" }
+        { "@type": "Offer", "name": "Today's spot offer - 3 months", "price": "9999", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-05" },
+        { "@type": "Offer", "name": "Today's spot offer - 6 months", "price": "13000", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-05" },
+        { "@type": "Offer", "name": "Today's spot offer - 12 months", "price": "18000", "priceCurrency": "INR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-05" }
       ]
     }
   }
@@ -158,8 +158,24 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/" },
+      { "@type": "ListItem", "position": 2, "name": "Membership rates", "item": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/#rates" },
+      { "@type": "ListItem", "position": 3, "name": "Location", "item": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/#location" },
+      { "@type": "ListItem", "position": 4, "name": "FAQ", "item": "https://platinumfitnessclubofficial-del.github.io/platinum-fitness-malakpet/#faq" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Platinum Fitness Club Unisex, Malakpet",
+    "datePublished": "2026-11-20",
+    "dateModified": "2026-12-05",
+    "inLanguage": "en-IN",
+    "isAccessibleForFree": true,
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": [".tunnel__title", ".tunnel__lede", ".hero__lede"]
@@ -750,6 +766,16 @@
         <div class="section-head section-head--center">
           <p class="eyebrow reveal">Questions</p>
           <h2 class="reveal" data-delay="1">Before you walk in.</h2>
+        </div>
+
+        <div class="quick-answer reveal" data-delay="2">
+          <p class="quick-answer__label">Quick answer</p>
+          <p class="quick-answer__text">
+            <strong>Platinum Fitness Club Unisex</strong> is an 8,000 sq ft gym in New Malakpet,
+            Hyderabad with 500+ live members, rated 4.8/5 from 85+ reviews. Membership costs
+            ₹5,000/month or ₹23,000/year, including steam bath, lockers and trainer guidance.
+            Open 6 AM–11 PM, Monday to Saturday. Call +91 74167 69922 for today's offers.
+          </p>
         </div>
 
         <div class="faq">
