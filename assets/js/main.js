@@ -262,14 +262,22 @@
 
   function tick() {
     var now = new Date();
-    var midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0);
-    var diff = Math.max(0, midnight - now);
+    var deadline = new Date("2026-12-25T23:59:59+05:30");
+    if (now >= deadline) {
+      // Offer ended: show zeros (keep layout stable).
+      hourEls.forEach(function (el) { el.textContent = "00"; });
+      minuteEls.forEach(function (el) { el.textContent = "00"; });
+      secondEls.forEach(function (el) { el.textContent = "00"; });
+      return;
+    }
+    var diff = Math.max(0, deadline - now);
     var total = Math.floor(diff / 1000);
-    var h = Math.floor(total / 3600);
+    var d = Math.floor(total / 86400);
+    var h = Math.floor((total % 86400) / 3600);
     var m = Math.floor((total % 3600) / 60);
     var s = total % 60;
 
-    hourEls.forEach(function (el) { el.textContent = pad(h); });
+    hourEls.forEach(function (el) { el.textContent = pad(d > 0 ? d * 24 + h : h); });
     minuteEls.forEach(function (el) { el.textContent = pad(m); });
     secondEls.forEach(function (el) { el.textContent = pad(s); });
   }

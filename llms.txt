@@ -18,7 +18,7 @@
 - 3 months: ₹12,000 rack rate
 - 6 months: ₹17,000
 - 12 months: ₹23,000
-- Today's spot offers (change daily, first come first served): 3 months ₹9,999 · 6 months ₹13,000 · 12 months ₹18,000
+- Christmas offer (valid till 25 December 2026, first come first served): 6 months + 2 months free = 8 months total, 35% off the standard 6-month rate
 
 ## Amenities
 
@@ -31,7 +31,7 @@
 
 ## Pages
 
-- [Home](index.html): membership rates, spot offers, location, FAQ
+- [Home](index.html): membership rates, Christmas offer, location, FAQ
 - [TV display board](tv/index.html): live offers shown on in-club screens
 
 ## About this file
