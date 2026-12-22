@@ -192,6 +192,11 @@
     function resize() {
       W = canvas.clientWidth || canvas.parentNode.clientWidth || window.innerWidth;
       H = canvas.clientHeight || canvas.parentNode.clientHeight || window.innerHeight;
+      // Guard: never let the backing store exceed the viewport (feedback loop protection)
+      W = Math.min(W, window.innerWidth || W);
+      H = Math.min(H, window.innerHeight || H);
+      if (!(W > 0)) W = window.innerWidth || 320;
+      if (!(H > 0)) H = window.innerHeight || 480;
       canvas.width = Math.round(W * dpr);
       canvas.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
