@@ -19,15 +19,15 @@
   /* Card data — real gym photography, ordered for a balanced first frame. */
   /* --------------------------------------------------------------------- */
   var IMAGES = [
-    { src: "assets/img/gym-social-1.jpg", title: "The floor" },
-    { src: "assets/img/gym-new-1.jpg", title: "Real results" },
-    { src: "assets/img/gym-new-3.jpg", title: "Coaches" },
-    { src: "assets/img/gym-brand-wall.jpg", title: "Platinum wall" },
-    { src: "assets/img/gym-new-2.jpg", title: "Strength" },
-    { src: "assets/img/gym-social-4.jpg", title: "Cardio" },
-    { src: "assets/img/gym-social-6.jpg", title: "Community" },
-    { src: "assets/img/gym-new-4.jpg", title: "Members" },
-    { src: "assets/img/gym-social-7.jpg", title: "Train here" }
+    { src: "assets/img/gym-social-1.jpg", title: "The floor", alt: "8,000 sq ft strength and cardio gym floor at Platinum Fitness Club Unisex, Malakpet Hyderabad" },
+    { src: "assets/img/gym-new-1.jpg", title: "Real results", alt: "Real member fitness results at unisex gym near Dilsukhnagar, New Malakpet" },
+    { src: "assets/img/gym-new-3.jpg", title: "Coaches", alt: "Certified gym trainers guiding members at Platinum Fitness Club Malakpet" },
+    { src: "assets/img/gym-brand-wall.jpg", title: "Platinum wall", alt: "Platinum Fitness Club Unisex brand wall, best gym in Malakpet Hyderabad" },
+    { src: "assets/img/gym-new-2.jpg", title: "Strength", alt: "Strength training and free weights zone at Platinum Fitness Club Unisex, Malakpet" },
+    { src: "assets/img/gym-social-4.jpg", title: "Cardio", alt: "Cardio zone with treadmills at unisex gym in New Malakpet, Hyderabad" },
+    { src: "assets/img/gym-social-6.jpg", title: "Community", alt: "Members training together at Platinum Fitness Club Unisex gym Malakpet" },
+    { src: "assets/img/gym-new-4.jpg", title: "Members", alt: "Working professionals and families at gym near Metro Pillar 1456, Malakpet" },
+    { src: "assets/img/gym-social-7.jpg", title: "Train here", alt: "Train at Platinum Fitness Club Unisex, opposite Zudio Metro Pillar 1456 Malakpet" }
   ];
 
   /* Same golden-angle ring as the original component. */
@@ -60,7 +60,7 @@
     var el = document.createElement("div");
     el.className = "tunnel-card";
     el.innerHTML =
-      '<img class="tunnel-card__img" alt="' + card.item.title + ' at Platinum Fitness Club, Malakpet" ' +
+      '<img class="tunnel-card__img" alt="' + card.item.alt + '" ' +
       'src="' + card.item.src + '" loading="lazy" decoding="async" draggable="false">' +
       '<div class="tunnel-card__veil"><span class="tunnel-card__label">' + card.item.title + "</span></div>";
     el.style.zIndex = String(card.index + 1);
