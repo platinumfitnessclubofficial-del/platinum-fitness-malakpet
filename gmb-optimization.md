@@ -120,3 +120,14 @@ Google reads **file names, captions and upload freshness** for local image ranki
 - Keyword meta, LocalBusiness + Gym schema, FAQPage schema, GeoCoordinates, openingHoursSpecification, Offer (Christmas), sameAs (Justdial/Instagram/YouTube) — all in `index.html`.
 - Every visible `<img>` now has a **keyword-rich descriptive alt text**; tunnel gallery images get per-photo alts from `assets/js/tunnel.js`.
 - Call buttons use `tel:+917416769922`; WhatsApp buttons use `wa.me/917416769922`.
+
+---
+
+## 10. Viral sharing — get posts seen and shared
+
+1. **Share every post** from GMB "Share" with UTM: `https://tinyurl.com/2cm4mgjs?utm_source=gmb&utm_medium=social&utm_campaign=viral`.
+2. Cross-post the same copy on **Instagram** (@platinumfitnessunisex.malakpet), **WhatsApp Status**, and the club's TV board / website — same text so the keyword signal accumulates.
+3. **Hashtag bank** (use 3–5): `#gyminmalakpet #unisexgym #malakpetgym #hyderabadfitness #gymnearme`.
+4. Ask happy members to **tag the club** on their posts — reviews + tags are the strongest local signal.
+5. Pin the top post ("Platinum Fitness Club Unisex - 4.8★, 500+ members, gym near Metro Pillar 1456") to the GMB post section.
+6. Repeat the same 4 post templates on a 7-day cycle (1–2 per week) so the algorithm sees fresh, keyword-rich content.

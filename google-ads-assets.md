@@ -10,6 +10,23 @@
 
 > Landing page already shows this offer (hero, offer card, rates table, FAQ, schema). Ad copy below is percentage-only — same as the site — so the ad and the page never disagree.
 
+> **Account:** use Google Ads account **550-788-0286** (unisex Malakpet). In the account switcher pick "Google Ads account 550-788-0286". This account holds the Platinum Fitness Club Unisex Malakpet campaigns.
+
+---
+
+## 0. Account + budget ("funds") setup — account 550-788-0286
+
+| Setting | Value | Where |
+|---|---|---|
+| Account | **550-788-0286** | Account switcher (top-right avatar → account list) |
+| Campaign type | Search (maximize conversions) | Campaign settings |
+| Daily budget | **₹340 / day** (start; raise after first week if conv. rate ≥ 2%) | Campaign settings → Budget & bids |
+| Bid strategy | Maximize conversions (manual CPC fallback) | Campaign settings |
+| Ad strength target | Good | Ad strength meter |
+| Call + WhatsApp extensions | Call asset + WhatsApp (msg) asset below | Ad group → Extensions |
+
+Budget rule: start at ₹340/day, check Conversions (pending until tracking is set up) and Cost/conv.; raise 20% if Cost/conv. drops.
+
 ---
 
 ## 1. Responsive Search Ad — headlines (15, each ≤ 30 chars)
@@ -107,15 +124,32 @@ Christmas 35% Off · 6+2 Months · ₹500 Trial Pass · Certified Trainers · St
 
 ---
 
-## 10. Tracking (pending — needs your IDs)
+## 10. Tracking — calls + WhatsApp messages (full UI setup)
 
-To track calls & WhatsApp as Google Ads conversions I still need from your account (**Google Ads → Tools → Conversions**):
-1. **Global tag ID** — `AW-XXXXXXXXX`
-2. **Conversion labels** — one for Call, one for WhatsApp (format `xxxxx/yyy`)
+These are the exact steps in **Google Ads → Conversions** (works regardless of the `AW-` tag ID; the `AW-` ID is only needed for the gtag/GA4 wiring via GTM).
 
-Paste them here and the tags get added to the site (via the existing GTM container `GTM-5F2D47LC`).
+### A. Create the two conversions (per account 550-788-0286)
+1. Tools → Conversions → **+ New conversion**.
+2. **Phone call** → name it e.g. `Call 74167699222` → select the phone number +91 74167 69922 → save.
+3. **WhatsApp message** → name it e.g. `WhatsApp Malakpet` → set the WhatsApp number +91 74167 69922 (via the WhatsApp asset in section 3) → save.
+4. Each conversion now shows a **conversion label** (format `xxxxx/yyy`) and can be selected in campaign settings → Conversions.
+
+### B. Verify the extensions are sending
+- Call asset: phone number must appear in the ad → phone clicks tracked.
+- WhatsApp (msg) asset: must show the prefilled wa.me link → message clicks tracked.
+- In any ad, click the Call / Message extension chips to confirm.
+
+### C. gtag wiring (when you paste the IDs)
+Once you give me the `AW-XXXXXXXXX` tag ID and the two conversion labels (from the list above), the tags get added to the site through the existing GTM container `GTM-5F2D47LC` (index.html), with trigger rules:
+- Call → `gtag('event','call_click'...) / conversion "Call ..."` (phone `tel:` links)
+- WhatsApp → `gtag('event','whatsapp_click'...) / conversion "WhatsApp ..."` (wa.me links)
+Paste the IDs and I'll finish that wiring.
+
+### D. Report the conversions
+Reports → Conversions; the new Call / WhatsApp conversions appear with live data from today. "Daily 5-6" conversion goal: set the account's conversion goal to ~5–6/day (Customize → Conversion actions → choose the two conversions → set a daily target), or use a Smart Bidding "Maximize conversions" so Google finds the cheapest 5–6/day.
 
 ---
 
 ### Change log
 - **2026-12-23** — Initial version: Christmas offer (6+2 months, 35% off, till 25 Dec 2026), percentage-only copy, phone 74167 69922.
+- **2026-12-26** — Added account 550-788-0286 selection, budget ("funds") setup, and full call + WhatsApp conversion UI setup steps.
