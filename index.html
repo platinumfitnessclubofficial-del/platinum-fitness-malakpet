@@ -8,6 +8,11 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <!-- Google Ads conversion tag (AW-18343722778) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18343722778"></script>
+  <script>
+    gtag('config', 'AW-18343722778');
+  </script>
   <!-- End Google tag -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -896,5 +901,20 @@
   <script type="module" src="assets/js/motion3d.js"></script>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/tunnel.js" defer></script>
+  <!-- Google Ads conversion tracking: calls + WhatsApp clicks -->
+  <script>
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('tel:') === 0) {
+        gtag('event', 'conversion', {'send_to': 'AW-18343722778/dNxgCN_A-NQdEJr--6pE'});
+        gtag('event', 'call_click', {'link_url': href});
+      } else if (href.indexOf('https://wa.me/') === 0) {
+        gtag('event', 'conversion', {'send_to': 'AW-18343722778/9SeqCOLA-NQdEJr--6pE'});
+        gtag('event', 'whatsapp_click', {'link_url': href});
+      }
+    }, true);
+  </script>
 </body>
 </html>
