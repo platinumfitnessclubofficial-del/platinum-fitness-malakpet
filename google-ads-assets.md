@@ -153,3 +153,48 @@ Reports → Conversions; the new Call / WhatsApp conversions appear with live da
 ### Change log
 - **2026-12-23** — Initial version: Christmas offer (6+2 months, 35% off, till 25 Dec 2026), percentage-only copy, phone 74167 69922.
 - **2026-12-26** — Added account 550-788-0286 selection, budget ("funds") setup, and full call + WhatsApp conversion UI setup steps.
+- **2026-12-26 (live audit + tracking installed)** — Tag `AW-17896443686` installed on site; conversion actions `Call 74167 69922 (Website)` and `WhatsApp 74167 69922 (Website)` created; see §11.
+
+---
+
+## 11. Live account audit + installed tracking (26 Dec 2026)
+
+Read directly from the signed-in Chrome profile (Profile 7, platinumfitnessclubofficial@gmail.com) on account **550-788-0286**.
+
+### A. Campaigns (Dec 1–25, 2026 data)
+| Campaign | Type | Budget | Status | Notes |
+|---|---|---|---|---|
+| **Malakpet** | Performance Max | **₹250.00/day** | Enabled · Eligible · opt. score 78.5% | cost ₹226.17 · clicks 196 · CTR 6.33% · conv 91.00 · conv value 91.00 · conv rate 46.43% · cost/conv ₹2.49 · impr 3,098. Asset groups: "Malakpet Landing Page" (74 assets, Ad strength Average), "aNNIVARSARY" |
+| 6m pgm malakpet unisex july | Performance Max | ₹200/day | Paused | |
+| malakpet Sales Flow | Performance Max | ₹200/day | Paused | |
+| PFC Malakpet \| Unisex Gym \| Search | Performance Max | ₹250/day | Paused | |
+
+- **Budget gap:** live Malakpet budget is ₹250/day, not the ₹340/day written in §0 — confirm before changing.
+- **Stale offer:** the enabled campaign's "Malakpet Landing Page" assets still reference the expired Christmas offer (valid till 25 Dec 2026) — refresh copy before advertising again.
+
+### B. Drafts in progress (2) — stale, do not publish
+| Draft | Type | Budget | Problems |
+|---|---|---|---|
+| `anniversary` | Search | ₹250/day | Final URL is a `google.com/search?...` page, not the website; Business name "SS FITNESS SOLUTIONS"; ads: "Anniversary Offer: 12+1 Months", "13 Months for Just Rs 15,000", "Offer Valid Till 30 Oct"; ~150 keywords incl. planet fitness / la fitness / equinox |
+| `Gym-Offer Anniversary` | Search | ₹250/day | Final URL is `https://wa.me/917416769922` (not the landing page); Business name "SS FITNESS SOLUTIONS"; 27 keywords incl. "ladies gym near malakpet"; ads: "12 + 1 Month Gym Membership", "13 Months at Just ₹15,000", "Limited to 50 Members Only"; stale anniversary ₹15,000 offer |
+
+Recommend discarding both drafts and building any new Search campaign from §1–§8 with the real website Final URL.
+
+### C. Conversion actions found before setup
+- **Clicks to call** (Google hosted) — Active/Success, 7 conversions.
+- **Local actions – Other engagements** (Google hosted) — Active, 324.
+- **Local actions – Directions** (Google hosted) — Active, 84.
+- **Contact (Page load www.google.com)** — Website, Awaiting conversions, URL rule points at `www.google.com/search?q=PFC+Unisex+Gym+Malakpet...` (misconfigured, cannot fire on our site).
+- **Calls from ads**, **Business profile – Tracked call**, **Business profile – Call**, **YouTube channel subscriptions**, **YouTube follow-on views** — awaiting/no data.
+- **Store visits** — Error/Misconfigured.
+- GA4 property **platinum fitness club (513079295)** was linked to this Ads account during setup.
+
+### D. Tracking now live
+- **Google tag (site `<head>`, index.html):** `https://www.googletagmanager.com/gtag/js`-equivalent loader `https://www.googletagmanager.com/gtm.js?id=AW-17896443686` ("Google-only" tag; Ads shows "correctly detected on your website" and "already installed").
+- **Conversion ID tag:** `AW-18343722778` (`gtag('config','AW-18343722778')`) also loaded, because the event snippets send to `AW-18343722778`.
+- **New conversion actions** (goal: Contact · Primary · Website · Manual event · Count: One · Value: 1 INR · 90-day click-through; status when created: Awaiting conversions):
+  - `Call 74167 69922 (Website)` → `send_to: 'AW-18343722778/dNxgCN_A-NQdEJr--6pE'`
+  - `WhatsApp 74167 69922 (Website)` → `send_to: 'AW-18343722778/9SeqCOLA-NQdEJr--6pE'`
+- **Click triggers (index.html, bottom):** delegated capture click listener on `a[href]` — `tel:` links fire the Call conversion + `call_click`; `https://wa.me/...` links fire the WhatsApp conversion + `whatsapp_click`. Covers header CTA, offer buttons, info card, footer and mobile sticky bar.
+- Commits: `110f8eb` (install Google tag), `6897883` (AW-18343722778 + click events).
+- Verify after a test click: Google Ads → Conversions should move the two new actions from "Awaiting conversions" to "Recording conversions" (allow a few hours; Tag Assistant can confirm).
